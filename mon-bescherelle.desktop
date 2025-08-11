@@ -1,0 +1,19 @@
+[Desktop Entry]
+Version=1.0
+Name=Mon Bescherelle
+Comment=Correcteur et traducteur de texte utilisant un LLM local
+
+# Chemin vers le script que nous avons rendu exécutable
+Exec=/home/user/QT_bescherelle/lanceur_QT_traite_texte.sh
+
+# Nom de l'icône (sans le chemin complet ni l'extension .png)
+Icon=icons8-correcteur-orthographique-80
+
+# Indique si l'application doit se lancer dans un terminal
+Terminal=false
+
+# Type d'entrée
+Type=Application
+
+# Catégories dans lesquelles l'application peut apparaître
+Categories=Utility;TextEditor;Office;
